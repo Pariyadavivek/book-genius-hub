@@ -1,0 +1,7 @@
+{
+  "name": "Book Tracker - AI-Powered Reading Assistant",
+  "description": "A sophisticated book tracking application featuring AI-powered reading recommendations, status management, and personalized reviews.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
